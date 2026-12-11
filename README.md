@@ -64,5 +64,172 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-BloomAPI is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.bloomtext.com
+BloomAPI provides HIPAA‑compliant texting and communication tools for healthcare providers. Its platform enables secure patient messaging, team collaboration, broadcast campaigns, video visits, and integration via a public API. Built with BAA inclusion, BloomAPI helps organizations improve patient satisfaction while meeting strict privacy regulations.
+
+**Areas:** HIPAA Texting · Patient Communication · Healthcare Messaging · Team Messaging · Broadcast SMS · Video Visits · Patient API
+
+## BloomAPI on APIs.io
+
+Everything profiled for BloomAPI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bloomapi/](https://apis.io/providers/bloomapi/)** — or go straight to one of the APIs or properties below.
+
+### APIs (18)
+
+- [BloomAPI Audit events API](https://apis.io/apis/bloomapi/bloomapi-audit-events-api/) — What people did in a workspace of your organization: sign-ins, chat views, exports, member and setting changes. Kept six years. Organization API keys only.
+- [BloomAPI Campaigns API](https://apis.io/apis/bloomapi/bloomapi-campaigns-api/) — One message sent to many patients from a clinic phone number, with per-patient delivery.
+- [BloomAPI Conversations API](https://apis.io/apis/bloomapi/bloomapi-conversations-api/) — The connected person's own conversations, team chats and patient conversations. OAuth only.
+- [BloomAPI Member events API](https://apis.io/apis/bloomapi/bloomapi-member-events-api/) — Who joined, was approved, or left a workspace of your organization, and who did it. Organization API keys only.
+- [BloomAPI Members API](https://apis.io/apis/bloomapi/bloomapi-members-api/) — People in a workspace of your organization, and who manages each membership. Organization API keys only.
+- [BloomAPI Messages API](https://apis.io/apis/bloomapi/bloomapi-messages-api/) — The connected person's own messages, in team chats and patient conversations. OAuth only.
+- [BloomAPI Organization API](https://apis.io/apis/bloomapi/bloomapi-organization-api/) — The organization an API key belongs to, and the workspace a call acts on.
+- [BloomAPI Participants API](https://apis.io/apis/bloomapi/bloomapi-participants-api/) — Staff and patients in one of the connected person's conversations. OAuth only.
+- [BloomAPI Patient conversations API](https://apis.io/apis/bloomapi/bloomapi-patient-conversations-api/) — Conversations with patients, one per patient and clinic phone number. Patient API.
+- [BloomAPI Patient imports API](https://apis.io/apis/bloomapi/bloomapi-patient-imports-api/) — Bulk imports of patient records. Patient API.
+- [BloomAPI Patient messages API](https://apis.io/apis/bloomapi/bloomapi-patient-messages-api/) — Messages with patients: send to a patient by ID or phone number, read patient messages by time range, and check delivery. Patient API.
+- [BloomAPI Patients API](https://apis.io/apis/bloomapi/bloomapi-patients-api/) — Patient records, always found by patient ID, phone number, or MRN. Patient API.
+- [BloomAPI Phone numbers API](https://apis.io/apis/bloomapi/bloomapi-phone-numbers-api/) — The clinic phone numbers messages to patients come from, and the team each belongs to.
+- [BloomAPI Profile API](https://apis.io/apis/bloomapi/bloomapi-profile-api/) — The person who connected your app with OAuth, and the grant itself.
+- [BloomAPI Reactions API](https://apis.io/apis/bloomapi/bloomapi-reactions-api/) — Emoji reactions on the connected person's messages. OAuth only.
+- [BloomAPI Teams API](https://apis.io/apis/bloomapi/bloomapi-teams-api/) — Teams in a workspace of your organization, and the people the API placed on them. Organization API keys only.
+- [BloomAPI Users API](https://apis.io/apis/bloomapi/bloomapi-users-api/) — Staff members of the connected person's workspace. OAuth only.
+- [BloomAPI Workspaces API](https://apis.io/apis/bloomapi/bloomapi-workspaces-api/) — The workspaces of your organization an organization API key reaches. Organization API keys only.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Bloomapi Webhooks](https://apis.io/asyncapis/bloomapi/bloomapi-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [BloomAPI Agentic Access](https://apis.io/agentic-access/bloomapi/bloomapi-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CampaignCreate](https://apis.io/schemas/bloomapi/bloomapi-campaign-create/)
+- [CampaignUpdate](https://apis.io/schemas/bloomapi/bloomapi-campaign-update/)
+- [MemberCreate](https://apis.io/schemas/bloomapi/bloomapi-member-create/)
+- [MessageSend](https://apis.io/schemas/bloomapi/bloomapi-message-send/)
+- [PatientCreate](https://apis.io/schemas/bloomapi/bloomapi-patient-create/)
+- [PatientUpdate](https://apis.io/schemas/bloomapi/bloomapi-patient-update/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bloomapi Context](https://apis.io/jsonld/bloomapi/bloomapi-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [BloomAPI API Rules](https://apis.io/rules/bloomapi/bloomapi-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [BloomAPI Authentication](https://apis.io/security/bloomapi/bloomapi-authentication/)
+- [BloomAPI Domain Security](https://apis.io/security/bloomapi/bloomapi-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [BloomAPI Scopes](https://apis.io/scopes/bloomapi/bloomapi-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [BloomAPI Plans Pricing](https://apis.io/plans/bloomapi/bloomapi-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [BloomAPI Rate Limits](https://apis.io/rate-limits/bloomapi/bloomapi-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.bloomtext.com)
+- [Documentation](https://www.bloomtext.com/developers/api/)
+- [Getting started](https://www.bloomtext.com/setup-guides/)
+- [API reference](https://www.bloomtext.com/api-reference/)
+- [Pricing](https://www.bloomtext.com/pricing/)
+- [Support](https://www.bloomtext.com/support/)
+- [Changelog](https://www.bloomtext.com/whats-new/)
+- [Blog](https://www.bloomtext.com/blog/)
+- [Security](https://www.bloomtext.com/how-to/security/baa/)
+- [Privacy policy](https://www.bloomtext.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 64.9** — strong · rubric 0.34.0 · scored 2026-12-11
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 70.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 56.7 |
+| Developer ergonomics | 62.1 |
+| Access clarity | 40.0 |
+
+**Agent readiness 50.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 29.7** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bloomapi/](https://apis.io/providers/bloomapi/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for BloomAPI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/bloomapi/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
